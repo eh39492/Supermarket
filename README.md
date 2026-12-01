@@ -17,3 +17,9 @@ Use a default printing profile. Supports may be necessary; follow the slicer's i
 
 CAD made entirely in Onshape. No AI was used in any process.
 
+
+
+<img width="1601" height="1012" alt="Screenshot 2026-11-30 195754" src="https://github.com/user-attachments/assets/d1708801-48ff-4dc3-a447-6a6fe2e8a51c" />
+<img width="1422" height="943" alt="Screenshot 2026-11-30 195815" src="https://github.com/user-attachments/assets/a48075da-023b-4ae7-9d97-95dac3c26a28" />
+<img width="1992" height="677" alt="Screenshot 2026-11-30 195950" src="https://github.com/user-attachments/assets/86767a02-2220-4b6f-a366-05094429cb26" />
+<img width="1281" height="833" alt="Screenshot 2026-11-30 195745" src="https://github.com/user-attachments/assets/c28e54b3-f104-4348-a8d2-fb5659fe1d81" />
